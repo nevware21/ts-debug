@@ -41,7 +41,7 @@
         "puppeteer": "25.19.0",
         "rollup": "^4.54.0",
         "rollup-plugin-cleanup": "^3.2.1",
-        "rollup-plugin-istanbul": "^5.0.0",
+        "rollup-plugin-istanbul": "^6.0.0",
         "rollup-plugin-minify-es": "^1.1.1",
         "sinon": "^15.0.0",
         "ts-mocha": "^10.0.0",
@@ -1231,7 +1231,7 @@
     "node_modules/@rush-temp/ts-debug": {
       "version": "0.0.0",
       "resolved": "file:projects/ts-debug.tgz",
-      "integrity": "sha512-g1GBakfjPhFD4R0f2It6/Pus8QMHOyt44vAgmQFxL0tLlPmf85o9havhiJu0jB+KGEJ4MeTXDWe5Mlhn8Se4Vg==",
+      "integrity": "sha512-+eXxv4Rzs82i+WYvRvBQmt5U94xaBdAx3wy5ZuEBl+FiNP1dUVXtm6mVXXzCgbxWJjR8/vh3aRY3qaptt/Ql0g==",
       "dependencies": {
         "@istanbuljs/nyc-config-typescript": "^1.0.2",
         "@microsoft/api-extractor": "^7.34.4",
@@ -1265,7 +1265,7 @@
         "puppeteer": "25.19.0",
         "rollup": "^4.54.0",
         "rollup-plugin-cleanup": "^3.2.1",
-        "rollup-plugin-istanbul": "^5.0.0",
+        "rollup-plugin-istanbul": "^6.0.0",
         "rollup-plugin-minify-es": "^1.1.1",
         "sinon": "^15.0.0",
         "ts-mocha": "^10.0.0",
@@ -1278,7 +1278,7 @@
     "node_modules/@rush-temp/ts-debug-providers": {
       "version": "0.0.0",
       "resolved": "file:projects/ts-debug-providers.tgz",
-      "integrity": "sha512-/azgmU7sU5e4Vn6hcKenlXmGtlgy19cTIXpe8kEmuVpg9FM/xftGllrZ9ZT2y8p4d3w46wwVAHs60XDYYK5Bmg==",
+      "integrity": "sha512-rCTBGdvV2CJxJglCRIB0JRMBCR5wF9EG/RhJ4+Uz3FEoCRHJtWcnccFZfZM6QFHLYWRMyzdmgbU7VUhJrVQOTg==",
       "dependencies": {
         "@istanbuljs/nyc-config-typescript": "^1.0.2",
         "@microsoft/api-extractor": "^7.34.4",
@@ -1312,7 +1312,7 @@
         "puppeteer": "25.19.0",
         "rollup": "^4.54.0",
         "rollup-plugin-cleanup": "^3.2.1",
-        "rollup-plugin-istanbul": "^5.0.0",
+        "rollup-plugin-istanbul": "^6.0.0",
         "rollup-plugin-minify-es": "^1.1.1",
         "sinon": "^15.0.0",
         "ts-mocha": "^10.0.0",
@@ -3572,9 +3572,9 @@
       }
     },
     "node_modules/flatted": {
-      "version": "3.5.0",
-      "resolved": "https://registry.npmjs.org/flatted/-/flatted-3.5.0.tgz",
-      "integrity": "sha512-H1rcmGe7Uf0PeYcuqKoc+/0+b1QX5QEya1kPyJhx4JnZcQateq0R0MGBi6aHSPuptJ/EtnnP94/saw0M3pOJTw=="
+      "version": "3.5.1",
+      "resolved": "https://registry.npmjs.org/flatted/-/flatted-3.5.1.tgz",
+      "integrity": "sha512-qzp88St5qssOkS6hnWEvsFqE6SGoQtamMc6ghNo2s2idGn3rvHl/mdmLKQr5egZeVcqHfVCXtPoY+DP0flzPTg=="
     },
     "node_modules/follow-redirects": {
       "version": "1.16.3",
@@ -7429,15 +7429,18 @@
       }
     },
     "node_modules/rollup-plugin-istanbul": {
-      "version": "5.0.0",
-      "resolved": "https://registry.npmjs.org/rollup-plugin-istanbul/-/rollup-plugin-istanbul-5.0.0.tgz",
-      "integrity": "sha512-5FMw55B/05AVfEM75yqlzcIBFCMzS4bKDF8mA1pq2XNzYcGUd6BElZM6wvc9sn2uAclTYn6pK+kt4R4JoHmNHA==",
+      "version": "6.0.0",
+      "resolved": "https://registry.npmjs.org/rollup-plugin-istanbul/-/rollup-plugin-istanbul-6.0.0.tgz",
+      "integrity": "sha512-WuMzNdIc+OKQpQFbxJJEuwgouDZPhteBFFVJZU9msJr6d51gq4cVTFAZ8w5fXYKXsJkj0FNJt5KSt1ANcozlnw==",
       "dependencies": {
-        "@rollup/pluginutils": "^5.0.5",
-        "istanbul-lib-instrument": "^6.0.1"
+        "@rollup/pluginutils": "^5.5.1",
+        "istanbul-lib-instrument": "^6.0.3"
+      },
+      "engines": {
+        "node": ">=18"
       },
       "peerDependencies": {
-        "rollup": "^1.20.0||^2.0.0||^3.0.0||^4.0.0"
+        "rollup": "^3.0.0 || ^4.0.0"
       },
       "peerDependenciesMeta": {
         "rollup": {
