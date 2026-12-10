@@ -70,7 +70,7 @@
         "@nevware21/ts-debug": "0.1.0"
     },
     "peerDependencies": {
-        "typescript": ">=1"
+        "typescript": "~7.0.2"
     },
     "devDependencies": {
         "@microsoft/api-extractor": "^7.34.4",
@@ -114,6 +114,7 @@
         "copyfiles": "^2.4.1"
     }
 }
+
 
 
 
